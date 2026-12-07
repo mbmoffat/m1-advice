@@ -1,4 +1,296 @@
 {
   "cleanUrls": true,
-  "trailingSlash": false
+  "trailingSlash": false,
+  "redirects": [
+    {
+      "source": "/mortgage-as-a-seafarer",
+      "destination": "https://www.mortgageonefinance.co.uk/seafarers-mortgages",
+      "statusCode": 301
+    },
+    {
+      "source": "/merchant-navy-mortgage",
+      "destination": "https://www.mortgageonefinance.co.uk/seafarers-mortgages",
+      "statusCode": 301
+    },
+    {
+      "source": "/how-much-can-a-seafarer-borrow",
+      "destination": "https://www.mortgageonefinance.co.uk/seafarers-mortgages",
+      "statusCode": 301
+    },
+    {
+      "source": "/seafarer-mortgage-help",
+      "destination": "https://www.mortgageonefinance.co.uk/seafarers-mortgage-guide-step-by-step-uk-approval",
+      "statusCode": 301
+    },
+    {
+      "source": "/seafarer-mortgage-foreign-currency-income",
+      "destination": "https://www.mortgageonefinance.co.uk/seafarer-mortgages-uk-offshore-income-fx-risk",
+      "statusCode": 301
+    },
+    {
+      "source": "/seafarers-earnings-deduction-mortgage",
+      "destination": "https://www.mortgageonefinance.co.uk/seafarer-mortgages-sed-uk-rates",
+      "statusCode": 301
+    },
+    {
+      "source": "/can-an-expat-get-a-uk-mortgage",
+      "destination": "https://www.mortgageonefinance.co.uk/expat-mortgage-broker",
+      "statusCode": 301
+    },
+    {
+      "source": "/expat-residential-mortgage",
+      "destination": "https://www.mortgageonefinance.co.uk/expat-mortgage-broker",
+      "statusCode": 301
+    },
+    {
+      "source": "/expat-buy-to-let-mortgage",
+      "destination": "https://www.mortgageonefinance.co.uk/expat-mortgage-broker",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk-mortgage-for-expats-in-australia",
+      "destination": "https://www.mortgageonefinance.co.uk/expat-mortgage-broker",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk-mortgage-for-expats-in-spain",
+      "destination": "https://www.mortgageonefinance.co.uk/expat-mortgage-broker",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk-mortgage-for-expats-in-portugal",
+      "destination": "https://www.mortgageonefinance.co.uk/expat-mortgage-broker",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk-mortgage-for-expats-in-uae",
+      "destination": "https://www.mortgageonefinance.co.uk/uae-dubai-expat-mortgages",
+      "statusCode": 301
+    },
+    {
+      "source": "/expat-mortgage-deposit",
+      "destination": "https://www.mortgageonefinance.co.uk/expat-mortgages-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/expat-remortgage",
+      "destination": "https://www.mortgageonefinance.co.uk/expat-remortgage-uk",
+      "statusCode": 301
+    },
+    {
+      "source": "/expat-limited-company-buy-to-let",
+      "destination": "https://www.mortgageonefinance.co.uk/expat-limited-company-buy-to-let",
+      "statusCode": 301
+    },
+    {
+      "source": "/expat-hmo-mortgage",
+      "destination": "https://www.mortgageonefinance.co.uk/hmo-mortgages",
+      "statusCode": 301
+    },
+    {
+      "source": "/expat-foreign-currency-income-mortgage",
+      "destination": "https://www.mortgageonefinance.co.uk/uk-mortgage-foreign-income",
+      "statusCode": 301
+    },
+    {
+      "source": "/returning-to-uk-expat-mortgage",
+      "destination": "https://www.mortgageonefinance.co.uk/uk-mortgages-for-returning-expats",
+      "statusCode": 301
+    },
+    {
+      "source": "/uk-mortgage-while-living-abroad",
+      "destination": "https://www.mortgageonefinance.co.uk/buy-uk-property-from-abroad-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/can-a-non-uk-resident-get-a-mortgage",
+      "destination": "https://www.mortgageonefinance.co.uk/non-uk-resident-mortgages",
+      "statusCode": 301
+    },
+    {
+      "source": "/how-much-can-an-expat-borrow",
+      "destination": "https://www.mortgageonefinance.co.uk/expat-mortgage-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/foreign-currency-mortgage-calculator",
+      "destination": "https://www.mortgageonefinance.co.uk/expat-mortgage-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/self-employed-mortgage",
+      "destination": "https://www.mortgageonefinance.co.uk/self-employed-mortgage-comprehensive-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/can-you-get-a-mortgage-when-self-employed",
+      "destination": "https://www.mortgageonefinance.co.uk/self-employed-mortgage-comprehensive-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/self-employed-mortgage-requirements",
+      "destination": "https://www.mortgageonefinance.co.uk/self-employed-mortgage-comprehensive-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/how-many-years-accounts-mortgage",
+      "destination": "https://www.mortgageonefinance.co.uk/self-employed-mortgage-comprehensive-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/newly-self-employed-mortgage",
+      "destination": "https://www.mortgageonefinance.co.uk/self-employed-mortgage-comprehensive-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/self-employed-1-year-accounts",
+      "destination": "https://www.mortgageonefinance.co.uk/self-employed-mortgage-comprehensive-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/self-employed-first-time-buyer",
+      "destination": "https://www.mortgageonefinance.co.uk/self-employed-mortgage-comprehensive-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/self-employed-remortgage",
+      "destination": "https://www.mortgageonefinance.co.uk/self-employed-mortgage-comprehensive-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/how-much-can-i-borrow-self-employed",
+      "destination": "https://www.mortgageonefinance.co.uk/how-much-can-you-borrow",
+      "statusCode": 301
+    },
+    {
+      "source": "/self-employed-mortgage-calculator",
+      "destination": "https://www.mortgageonefinance.co.uk/how-much-can-you-borrow",
+      "statusCode": 301
+    },
+    {
+      "source": "/contractor-mortgage",
+      "destination": "https://www.mortgageonefinance.co.uk/contractor-mortgages-uk",
+      "statusCode": 301
+    },
+    {
+      "source": "/company-director-mortgage",
+      "destination": "https://www.mortgageonefinance.co.uk/company-director-mortgage",
+      "statusCode": 301
+    },
+    {
+      "source": "/director-retained-profit-mortgage",
+      "destination": "https://www.mortgageonefinance.co.uk/company-director-mortgage",
+      "statusCode": 301
+    },
+    {
+      "source": "/residential-mortgage-through-limited-company",
+      "destination": "https://www.mortgageonefinance.co.uk/company-director-mortgage",
+      "statusCode": 301
+    },
+    {
+      "source": "/limited-company-buy-to-let-mortgage",
+      "destination": "https://www.mortgageonefinance.co.uk/limited-company-buy-to-let",
+      "statusCode": 301
+    },
+    {
+      "source": "/limited-company-buy-to-let-criteria",
+      "destination": "https://www.mortgageonefinance.co.uk/limited-company-buy-to-let",
+      "statusCode": 301
+    },
+    {
+      "source": "/limited-company-buy-to-let-deposit",
+      "destination": "https://www.mortgageonefinance.co.uk/limited-company-buy-to-let",
+      "statusCode": 301
+    },
+    {
+      "source": "/how-much-can-a-limited-company-borrow-btl",
+      "destination": "https://www.mortgageonefinance.co.uk/limited-company-buy-to-let",
+      "statusCode": 301
+    },
+    {
+      "source": "/first-time-landlord-limited-company",
+      "destination": "https://www.mortgageonefinance.co.uk/limited-company-buy-to-let",
+      "statusCode": 301
+    },
+    {
+      "source": "/limited-company-vs-personal-name-buy-to-let",
+      "destination": "https://www.mortgageonefinance.co.uk/limited-company-buy-to-let",
+      "statusCode": 301
+    },
+    {
+      "source": "/moving-buy-to-let-into-a-limited-company",
+      "destination": "https://www.mortgageonefinance.co.uk/limited-company-buy-to-let",
+      "statusCode": 301
+    },
+    {
+      "source": "/setting-up-an-spv-for-buy-to-let",
+      "destination": "https://www.mortgageonefinance.co.uk/limited-company-buy-to-let",
+      "statusCode": 301
+    },
+    {
+      "source": "/spv-mortgage",
+      "destination": "https://www.mortgageonefinance.co.uk/limited-company-buy-to-let",
+      "statusCode": 301
+    },
+    {
+      "source": "/portfolio-landlord-limited-company-mortgage",
+      "destination": "https://www.mortgageonefinance.co.uk/limited-company-buy-to-let",
+      "statusCode": 301
+    },
+    {
+      "source": "/limited-company-hmo-mortgage",
+      "destination": "https://www.mortgageonefinance.co.uk/hmo-mortgages",
+      "statusCode": 301
+    },
+    {
+      "source": "/limited-company-holiday-let-mortgage",
+      "destination": "https://www.mortgageonefinance.co.uk/holiday-let-mortgage-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/limited-company-buy-to-let-calculator",
+      "destination": "https://www.mortgageonefinance.co.uk/buy-to-let-rental-stress-test-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/bank-of-england-base-rate-history",
+      "destination": "https://www.mortgageonefinance.co.uk/bank-of-england-base-rate-history",
+      "statusCode": 301
+    },
+    {
+      "source": "/calculators",
+      "destination": "https://www.mortgageonefinance.co.uk/calculators",
+      "statusCode": 301
+    },
+    {
+      "source": "/remortgage-calculator",
+      "destination": "https://www.mortgageonefinance.co.uk/remortgage-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/loan-to-value-calculator",
+      "destination": "https://www.mortgageonefinance.co.uk/loan-to-value-ltv-calculator",
+      "statusCode": 301
+    },
+    {
+      "source": "/second-home-mortgage-calculator",
+      "destination": "https://www.mortgageonefinance.co.uk/second-home-mortgage-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/guarantor-jbsp-mortgage-calculator",
+      "destination": "https://www.mortgageonefinance.co.uk/guarantor-mortgage-guide",
+      "statusCode": 301
+    },
+    {
+      "source": "/library",
+      "destination": "https://www.mortgageonefinance.co.uk/mortgage-guides",
+      "statusCode": 301
+    },
+    {
+      "source": "/(.*)",
+      "destination": "https://www.mortgageonefinance.co.uk/",
+      "statusCode": 301
+    }
+  ]
 }
